@@ -37,8 +37,9 @@ $('inv').onclick=()=>{
     b.onclick=()=>{viewing=i;$('view').hidden=false;$('info').textContent=`${G[i][0]}\n[${G[i][1]}]\n\n${G[i][3]}`;reveal($('view'),G[i][2]);tune([659,880])};return b}));
   $('bag').className='open'};
 $('shut').onclick=()=>{$('bag').className='';viewing=-1};
-$('snd').onclick=()=>{on=!on;$('snd').textContent=on?'SOUND ON':'SOUND OFF';audio()};
-setInterval(()=>{T++;if(T>until)pose='idle';scene();santa();
-  if(shown!=-1){if(shown<0){c=$('art').getContext('2d');c.clearRect(0,0,32,32);box('#d62839',1)}else paint($('art'),shown,T-born)}
-  if(viewing>=0)paint($('view'),viewing,T)},100);
-restart();
+$('snd').onclick=()=>{
+  musicOn=!musicOn;
+  $('snd').textContent=musicOn?'SOUND ON':'SOUND OFF';
+  if(musicOn)audio();
+  else if(musicTimer){clearInterval(musicTimer);musicTimer=null}
+};
