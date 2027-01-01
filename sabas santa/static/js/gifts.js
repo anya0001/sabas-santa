@@ -1,5 +1,5 @@
 // [name, rarity, reveal keyframes, message, Santa's reaction, draw]
-const m=i=>O[i][3], t=i=>O[i][2].replace(/❤️/g,'<3');
+const m=i=>O[i][3], t=i=>O[i][2].replace(//g,'<3');
 const potato=(hat)=>()=>{O[1][3]();R('#111',11,17,2,2);R('#111',19,17,2,2);if(hat){R('#d62839',11,3,11,5);R('#f4f8ff',10,8,13,2)}else{R('#ffd23f',10,3,13,4);R('#ffd23f',10,1,2,2);R('#ffd23f',15,0,3,3);R('#ffd23f',21,1,2,2)}};
 const spidey=()=>{D('#d62839',16,12,9);D('#f4f8ff',12,12,3);D('#f4f8ff',20,12,3);R('#2456c9',12,21,9,6);R('#d62839',10,27,5,3);R('#d62839',18,27,5,3)};
 const G=[
