@@ -6,7 +6,7 @@ const G=[
 ['The first letter','RARE','translateY(90px) scale(.2)|scale(1.1)',t(0).replace('Twenty little surprises','A whole pile of little surprises'),"AWW. KEEP THAT ONE SOMEWHERE SAFE.",m(0)],
 ['The Holy Potato','LEGENDARY','scale(0) rotate(-720deg)|scale(1.5)|scale(1)',t(1),"WAIT. EVERYONE STAY CALM. WE HAVE A LEGENDARY ITEM.",m(1)],
 ['Teddy','COMMON','translateY(-120px)|none|translateY(-45px)|none',t(2),"HE ASKED TO SIT ON YOUR BED. I SAID MAYBE.",m(2)],
-["Messi's number 10 shirt",'EPIC','rotateY(900deg) scale(.3)|none',t(3),"ONE SIZE FITS GOATS.",m(3)],
+["Messi's number 10 shirt",'LEGENDARY','rotateY(900deg) scale(.3)|none',t(3),"ONE SIZE FITS GOATS.",m(3)],
 ['Box of sweets','COMMON','scaleY(.2)|scaleY(1.3)|scaleY(.9)|none',t(4),"I ONLY ATE TWO. MAYBE SIX.",m(4)],
 ['Football','UNCOMMON','translate(-150px,-100px)|translate(-60px,30px)|translate(0,-50px) rotate(360deg)|rotate(360deg)',t(5),"NOT IN THE LIVING ROOM, SABA.",m(5)],
 ['Spider-Man toy','RARE','rotate(70deg) translateY(-150px)|rotate(-30deg)|rotate(12deg)|none',t(6),"HE CAME IN THROUGH MY CHIMNEY. RUDE.",m(6)],
