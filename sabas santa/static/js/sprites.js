@@ -12,11 +12,11 @@ const letter=`Dear Saba,
 
 Merry Christmas! I wanted to give you something special this year. Since I couldn't wrap everything I wanted to give you into a real box, I decided to make you an entire little world instead.
 
-So here you are. Twenty little surprises, made with love and a questionable amount of coding.
+So here you are. Little surprises, made with love and a questionable amount of coding.
 
 Enjoy every single one.
 
-Merry Christmas! ❤️`;
+Merry Christmas and happy new year! <3`;
 // [name, animation, message, draw, rarity]
 const O=[
 ['THE FIRST LETTER 💌','pop',letter,()=>env(red)],
@@ -51,7 +51,7 @@ Some gifts are things, some are memories, and some are just potatoes.
 
 But this little game is something I made especially for you.
 
-Merry Christmas, Saba. ❤️`,()=>env('#ff5c8a')],
+Lob you, Saba. <3`,()=>env('#ff5c8a')],
 ['THE FINAL PRESENT 🎄','grow',`THE BEST PART OF CHRISTMAS IS SHARING IT WITH SOMEONE SPECIAL.
 
 MERRY CHRISTMAS, SABA! ❤️`,()=>{heart(yel,16,9,7);heart(T%8<4?red:'#ff5c8a',16,10,6);R(wht,9,7,3,3);for(let i=0;i<8;i++)R(yel,(i*11+T)%32,(i*7+T)%32,1,1)},'★ ULTIMATE GIFT ★']];
