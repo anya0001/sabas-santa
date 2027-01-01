@@ -1,0 +1,10 @@
+@use '../abstracts/variables' as *;
+
+#ring { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; flex: none;
+  canvas { width: 11%; background: $green; border: 2px solid $gold; }
+}
+#slots { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; width: 100%;
+  button { padding: 2px; margin: 0; background: $night; min-width: 0; }
+  canvas { display: block; width: 100%; }
+}
+#view { width: 130px; height: 130px; flex: none; }

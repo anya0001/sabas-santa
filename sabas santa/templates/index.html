@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Santa's Bag of Surprises</title>
+<meta name="claude:search" content="A retro pixel-art Christmas gift game. Santa pulls animated presents from his sack in a random order and comments on each in a speech bubble.">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
+</head>
+<body>
+<canvas id="bg"></canvas>
+<main id="app">
+  <header class="box"><h1>Santa's Bag</h1><button id="inv">MY BAG</button><button id="snd">SOUND ON</button></header>
+  <div id="ring"></div>
+  <div id="bubble"><div id="say" aria-live="polite"></div></div>
+  <canvas id="santa" width="96" height="80" aria-label="Santa and his sack"></canvas>
+  <button id="go">TAKE OUT A GIFT</button>
+  <button id="again" hidden>PLAY AGAIN</button>
+  <button id="thank" hidden>THANK SANTA</button>
+  <p id="hint">Press the button to discover your presents!</p>
+</main>
+<div id="ov" role="dialog" aria-modal="true"><div id="card">
+  <h2 id="name"></h2><div id="rar"></div><canvas id="art" width="32" height="32"></canvas>
+  <p id="msg"></p><p id="quip"></p><button id="next">KEEP IT</button>
+</div></div>
+<div id="bag" role="dialog" aria-modal="true" aria-label="Your bag"><div class="box">
+  <h2>Saba's things</h2><div id="slots"></div><canvas id="view" width="32" height="32" hidden></canvas><p id="info"></p><button id="shut">CLOSE</button>
+</div></div>
+<script src="{{ url_for('static', filename='js/sprites.js') }}"></script><script src="{{ url_for('static', filename='js/gifts.js') }}"></script><script src="{{ url_for('static', filename='js/sound.js') }}"></script><script src="{{ url_for('static', filename='js/scene.js') }}"></script><script src="{{ url_for('static', filename='js/bubble.js') }}"></script><script src="{{ url_for('static', filename='js/game.js') }}"></script>
+</body>
+</html>

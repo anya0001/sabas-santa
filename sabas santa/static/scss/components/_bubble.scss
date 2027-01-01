@@ -1,0 +1,14 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+#bubble {
+  @include pixel-border;
+  position: relative; width: calc(100% - 20px); height: 132px; flex: none; margin: 8px 0 22px;
+  padding: 12px; background: $cream; color: $ink; cursor: pointer;
+  // pixel pointer down to Santa's head
+  &::after {
+    content: ''; position: absolute; left: 27%; top: 100%; width: 24px; height: 6px; background: $cream;
+    box-shadow: -4px 0 $ink, 4px 0 $ink, -4px 6px 0 -0px $cream, -8px 6px $ink, 0 6px $ink, -8px 12px $ink;
+  }
+}
+#say { height: 100%; overflow: auto; white-space: pre-line; }

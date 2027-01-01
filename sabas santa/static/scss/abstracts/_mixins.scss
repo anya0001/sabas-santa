@@ -1,0 +1,12 @@
+@use 'variables' as *;
+// stepped 8-bit border with cut corners
+@mixin pixel-border($line: $ink, $s: 4px) {
+  border: 0;
+  margin: $s;
+  box-shadow: 0 (-$s) $line, 0 $s $line, (-$s) 0 $line, $s 0 $line, 0 (2 * $s) rgba(0, 0, 0, .45);
+}
+@mixin overlay($z) {
+  position: fixed; inset: 0; z-index: $z; display: none; padding: 14px;
+  align-items: center; justify-content: center; background: rgba(3, 6, 32, .93);
+  &.open { display: flex; }
+}

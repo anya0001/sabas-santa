@@ -1,0 +1,10 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+button {
+  @include pixel-border;
+  font: inherit; color: $cream; background: $red; padding: 12px; cursor: pointer; text-shadow: 2px 2px $ink;
+  &:active { transform: translateY(4px); }
+  &:disabled { filter: grayscale(.8); cursor: default; }
+  &:focus-visible { outline: 3px dashed $gold; outline-offset: 6px; }
+}

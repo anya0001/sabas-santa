@@ -1,0 +1,4 @@
+.fx { position: fixed; z-index: 3; width: 8px; height: 8px; pointer-events: none; animation: fly 1.3s steps(10) forwards; }
+@keyframes fly { to { transform: translate(var(--x), var(--yy)); opacity: 0; } }
+.shake { animation: shake .16s steps(2) infinite; }
+@keyframes shake { 50% { transform: translateX(8px) rotate(6deg); } }
