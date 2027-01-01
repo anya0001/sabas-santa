@@ -9,7 +9,7 @@ const reveal=(el,frames)=>el.animate(frames.split('|').map(f=>({transform:f})),{
 const hello="MERRY CHRISTMAS, SABA!!\n\nGuess what? This whole bag is yours!\n\nI travelled all the way from the North Pole just to bring you these.\n\nNow let's see what's inside...";
 $('go').onclick=async()=>{
   if(busy||!queue.length)return;
-  busy=true;$('go').disabled=$('inv').disabled=true;audio();tune([330,440]);
+  busy=true;$('go').disabled=$('inv').disabled=true;audio().then(()=>tune([330,440]));
   const i=queue.shift(),[name,rarity,frames,msg,quip]=G[i];
   const big=['LEGENDARY','MYTHICAL','ULTIMATE'].includes(rarity);finale=i==last;
   talk(finale?"AND NOW... THE LAST ONE. I SAVED SOMETHING SPECIAL FOR YOU.":peek());
