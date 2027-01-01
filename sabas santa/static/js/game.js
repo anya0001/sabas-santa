@@ -1,8 +1,8 @@
-// game flow: shuffled gifts, reveal, bag, ending
+// game flow: gifts in project order, reveal, bag, ending
 const last=G.length-1, got=[];
 let queue=[], viewing=-1, shown=-1, born=0;
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
-const shuffle=()=>{queue=[...Array(last).keys(),last]};
+const resetQueue=()=>{queue=[...Array(last).keys(),last]};
 const paint=(cv,i,time)=>{const keep=T;c=cv.getContext('2d');c.clearRect(0,0,32,32);T=time??20;G[i][5]();T=keep};
 const thumb=i=>{const cv=document.createElement('canvas');cv.width=cv.height=32;paint(cv,i);return cv};
 const reveal=(el,frames)=>el.animate(frames.split('|').map(f=>({transform:f})),{duration:1300,easing:'steps(16)'});
@@ -28,7 +28,7 @@ $('next').onclick=()=>{
   done=true;$('app').classList.add('end');$('go').hidden=$('hint').hidden=true;$('again').hidden=$('thank').hidden=false;
   $('ring').replaceChildren(...got.map(thumb));act('party',1e9);burst(100);
   talk("THAT'S IT. THE BAG IS EMPTY!\nCongratulations, Saba! You've officially emptied Santa's bag.\nMERRY CHRISTMAS!")};
-function restart(){got.length=0;done=false;shuffle();$('app').classList.remove('end');$('ring').replaceChildren();$('go').hidden=$('hint').hidden=false;$('go').disabled=$('thank').disabled=false;$('again').hidden=$('thank').hidden=true;act('wave',30);talk(hello)}
+function restart(){got.length=0;done=false;resetQueue();$('app').classList.remove('end');$('ring').replaceChildren();$('go').hidden=$('hint').hidden=false;$('go').disabled=$('thank').disabled=false;$('again').hidden=$('thank').hidden=true;act('wave',30);talk(hello)}
 $('again').onclick=restart;
 $('thank').onclick=()=>{act('wave',1e9);$('thank').disabled=true;burst(50);tune([784,659,523,659,784,1047]);talk("YOU'RE WELCOME, SABA. HO HO HO... SEE YOU NEXT CHRISTMAS!")};
 $('inv').onclick=()=>{
