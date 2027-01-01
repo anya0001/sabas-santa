@@ -2,7 +2,7 @@
 const last=G.length-1, got=[];
 let queue=[], viewing=-1, shown=-1, born=0;
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
-const shuffle=()=>{queue=[...Array(last).keys()].sort(()=>Math.random()-.5);queue.push(last)};
+const shuffle=()=>{queue=[...Array(last).keys(),last]};
 const paint=(cv,i,time)=>{const keep=T;c=cv.getContext('2d');c.clearRect(0,0,32,32);T=time??20;G[i][5]();T=keep};
 const thumb=i=>{const cv=document.createElement('canvas');cv.width=cv.height=32;paint(cv,i);return cv};
 const reveal=(el,frames)=>el.animate(frames.split('|').map(f=>({transform:f})),{duration:1300,easing:'steps(16)'});
